@@ -1,0 +1,15 @@
+= Converters
+
+After Asciidoctor parses an AsciiDoc document, it uses a converter to generate the output format of your choice, such as HTML, DocBook, or PDF. Asciidoctor includes a handful of built-in converters. The Asciidoctor project provides additional converters that you can add on, which are distributed separately. You can also create your own converter or use on published by a third party.
+
+== What is a converter?
+A converter takes AsciiDoc and transforms it into a different format. More specifically, it processes each node (i.e., block or inline element) in a parsed AsciiDoc document in document order and returns a converted fragment, which the processor combines to create the output document. Each converter produces a specific output format, such as HTML or DocBook XML.
+
+In addition to generating traditional articles and books from AsciiDoc documents, you can also use Asciidoctor to create HTML-based slide decks, static websites, and documentation sites. When using these add-on converters, you may need to include some additional structure rules to a document. However, nothing in this structure restricts you from being able to publish the content as a normal document, too.
+
+== What is a backend?
+Each converter is correlated with an output format using a backend identifier. From the user's perspective, the backend represents the desired output format. A converter will register itself with a backend identifier to claim that it produces that output format. For example, the backend identifier for the built-in HTML 5 converter is html5. Thus, from the processor's perspective, the backend is the value it uses to identify which converter to use.
+
+A custom converter can either introduce or reclaim a backend identifier. Since it's possible for a converter to reclaim a backend identifier, we can't say that a backend universally equates to a given converter. Rather, the backend identifier informs the processor which converter to select to handle the requested backend based on what's currently registered.
+
+The user selects which converter to use to convert a document by specifying the ``backend`` document attribute, ``-b`` (``--backend``) command line option, or backend API option (e.g., ``--backend=docbook5``). The ``html5`` and ``docbook5`` backends can be referred to using the aliases html and docbook, respectively.

@@ -1,0 +1,14 @@
+=  Generate HTML from AsciiDoc
+
+To convert an AsciiDoc document to HTML:
+
+1. Open a terminal.
+2. Switch to the directory that contains the target document.
+3. Call the Asciidoctor processor with the `asciidoctor` command, followed by the name of the document.
+
+    ----
+    asciidoct mu-document.adoc
+    ----
+
+
+

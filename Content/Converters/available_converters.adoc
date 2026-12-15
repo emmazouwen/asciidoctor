@@ -1,0 +1,20 @@
+= Available Converters
+
+This page lists the converters, along with their associated backends and output formats, which are either built into Asciidoctor or distributed separately by the Asciidoctor project.
+
+== Built-in converters
+These built-in converters are bundled with Asciidoctor.
+
+- *HTML*. The HTML 5 converter (backend: ``html`` or  ``html5``) generates HTML5 styled with CSS3. This is the converter Asciidoctor uses by default.
+- *XHTML*. The XHTML variant of the HTML 5 converter. To use the XHTML converter, assign ``xhtml`` or ``xhtml5`` to the backed option.
+- *DocBook*. The DocBook 5.0 converter generates DocBook 5.0 XML. To use the converter, assign ``docbook`` or ``docbook5`` to the backend option.
+- *Man page*. The man page converter generates manual pages for software used on Unix and Unix-like operating systems. To use the man page converter, assign ``manpage`` to the backend option.
+
+== Add-on converters
+
+You can use add-on converters, which plug into Asciidoctor by adding the appropriate library to the run-timee path (for example, ``-r`` ``asciidoctor-pdf``).
+
+- *PDF*. The PDF converter (backend: pdf) generates a portable document format. Requires the ``asciidoctor-pdf`` gem.
+- *EPUB3*. The EPUB3 converter (backend: epub3) generates a distribution and interchange format standard for digital publications and documents. Requires the ``asciidoctor-epub3`` gem.
+- *Reveal.js*. The Reveal.js converter generates a Reveal.js presentation from an AsciiDoc document. Requires Asciidoctor Reveal.js.
+- *Bespoke*. The Bespoke converter generates a Bespoke presentation from an AsciiDoc document. Requires Asciidoctor Bespoke.

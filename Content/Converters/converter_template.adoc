@@ -1,0 +1,13 @@
+= Converter Templates
+
+This page explains how the converter template mechanism works in Asciidoctor and how you can make use of it to customize the output of a converter that supports it.
+
+== What is a template?
+
+A template is a type of source file that's focused on producing output. 
+
+You can think of template as source code in which the output text forms the primary structure and the programming logic is weaved in between. 
+
+When you write a template, you begin with static text. Then you intersperse logic around regions of that text. This logic allows you to either conditionally select text or repeat it based on information provided by a backing data model.
+
+The most common template engine in Ruby is ERB because it's built into the language.

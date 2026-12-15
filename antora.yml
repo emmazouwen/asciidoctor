@@ -1,0 +1,10 @@
+name: asciidoctor
+title: Asciidoctor
+version: 1.5.6
+start_page: 
+asciidoc:
+  attributes:
+    source-language: asciidoc@
+    table-caption: false
+nav:
+- Content/ROOT/nav.ado
